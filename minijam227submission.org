@@ -1,5 +1,5 @@
 #+title: Minijam227submission
-* TODO "Mini Jam 227 Submission" [0%] :work:
+* TODO "Mini Jam 227 Submission" [33%] :work:
 DEADLINE: <2027-01-04 Mon>
 :PROPERTIES:
 :ORDERED:  t
@@ -19,7 +19,7 @@ my goals are:
 1. previous game jammer's experiences
 *** who can I talk to who might provide insights?
 1. previous game jammers
-** TODO plan "Mini Jam 227 Submission" [2/5]
+** DONE plan "Mini Jam 227 Submission" [5/5]
 DEADLINE: <2027-01-01 Fri>
 :PROPERTIES:
 :ORDERED:  t
@@ -47,21 +47,71 @@ CLOCK: [2026-12-30 Wed 09:57]--[2026-12-30 Wed 10:00] =>  0:03
 CLOCK: [2026-12-30 Wed 10:00]--[2026-12-30 Wed 10:01] =>  0:01
 :END:
 **** make sure to scour the project archives as well
-*** TODO consolidate the basket of "Mini Jam 227 Submission" into a component outline :think:@computer:
+*** DONE consolidate the basket of "Mini Jam 227 Submission" into a component outline :think:@computer:
 :PROPERTIES:
 :EFFORT:   5min
 :END:
+:LOGBOOK:
+- State "DONE"       from "TODO"       [2026-12-30 Wed 10:01]
+:END:
 
-*** TODO break down the components of "Mini Jam 227 Submission" into smaller ones :think:@computer:
+*** DONE break down the components of "Mini Jam 227 Submission" into smaller ones :think:@computer:
 :PROPERTIES:
 :EFFORT:   10min
 :END:
+:LOGBOOK:
+- State "DONE"       from "TODO"       [2026-12-30 Wed 10:04]
+CLOCK: [2026-12-30 Wed 10:01]--[2026-12-30 Wed 10:04] =>  0:03
+:END:
 
-*** TODO sketch out tasks of "Mini Jam 227 Submission" :flow:@computer:
+*** DONE sketch out tasks of "Mini Jam 227 Submission" :flow:@computer:
 :PROPERTIES:
 :EFFORT:   15min
 :END:
+:LOGBOOK:
+- State "DONE"       from "TODO"       [2026-12-30 Wed 10:08]
+:END:
 
+** TODO components [0/4]
+*** TODO research [0/1]
+**** TODO research how to lead a game jam team :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+**** TODO research what pitfalls I might fall into while organizing a game jam team :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+*** TODO recruit [0/1]
+:PROPERTIES:
+:ORDERED:  t
+:END:
+**** TODO look for team members who have the skills you want and ask them to join :@internet:
+**** TODO get the needed team members [/]
+***** WAIT get a sound designer (who is ideally a composer)
+***** WAIT get a programmer
+***** WAIT get an artist
+*** TODO brainstorm [0/2]
+:PROPERTIES:
+:ORDERED:  t
+:END:
+**** TODO come up with 100 ideas based on the theme :@computer:think:
+:PROPERTIES:
+:EFFORT:   1h
+:END:
+**** TODO ask the team to come up with ideas :@computer:think:
+*** TODO plan [0/3]
+SCHEDULED: <2027-01-01 Fri>
+**** TODO make a poll based on the best ideas you've seen so far :@computer:think:
+:PROPERTIES:
+:EFFORT:   5min
+:END:
+**** WAIT wait for the poll to finish :@computer:think:
+SCHEDULED: <2026-12-31 Thu 10:00>
+**** TODO create an action plan for what the team (and I) need to do :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
 ** TODO finish "Mini Jam 227 Submission" [0/1]
 :PROPERTIES:
 :ORDERED:  t
