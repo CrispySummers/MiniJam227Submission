@@ -1,0 +1,53 @@
+#+title: Minijam227submission
+* TODO "Mini Jam 227 Submission" [0%] :work:
+DEADLINE: <2027-01-04 Mon>
+:PROPERTIES:
+:ORDERED:  t
+:END:
+** TODO plan "Mini Jam 227 Submission" [0/6]
+DEADLINE: <2027-01-01 Fri>
+:PROPERTIES:
+:ORDERED:  t
+:END:
+*** TODO capture your thoughts on "Mini Jam 227 Submission" :think:@computer:
+:PROPERTIES:
+:EFFORT:   8min
+:END:
+**** questions to ask during an initial project brainstorm
+***** what is my goal or intention?
+***** what do I already know about this project?
+***** what don't I know that I need to find out?
+***** what can I read or listen to for relevant ideas?
+***** who can I talk to who might provide insights?
+*** TODO search for notes related to "Mini Jam 227 Submission" and dump them into the "basket" :@computer:
+:PROPERTIES:
+:EFFORT:   5min
+:END:
+**** make sure to scour the project archives as well
+*** TODO consolidate the basket of "Mini Jam 227 Submission" into a component outline :think:@computer:
+:PROPERTIES:
+:EFFORT:   5min
+:END:
+
+*** TODO break down the components of "Mini Jam 227 Submission" into smaller ones :think:@computer:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+
+*** TODO sketch out tasks of "Mini Jam 227 Submission" :flow:@computer:
+:PROPERTIES:
+:EFFORT:   15min
+:END:
+
+** TODO finish "Mini Jam 227 Submission" [0/1]
+:PROPERTIES:
+:ORDERED:  t
+:END:
+*** TODO review my project for packets of work that I could reuse :@computer:
+:PROPERTIES:
+:EFFORT:   5min
+:END:
+*** TODO review my project to see what went right and what went wrong :@computer:
+:PROPERTIES:
+:EFFORT:   5min
+:END:
