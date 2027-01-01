@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://c0tlwxg5iil18"]
+
+[ext_resource type="Script" uid="uid://bm5rqwtcaxx0w" path="res://scripts/ui/sheep_menu.gd" id="1_t65a4"]
+
+[node name="Sheep Menu" type="VBoxContainer" unique_id=796621204]
+offset_left = 867.0
+offset_top = 41.0
+offset_right = 1127.0
+offset_bottom = 595.0
+script = ExtResource("1_t65a4")
+
+[node name="Sheep List" type="ItemList" parent="." unique_id=511959804]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Buttons" type="HBoxContainer" parent="." unique_id=809531938]
+layout_mode = 2
+
+[node name="Shear Button" type="Button" parent="Buttons" unique_id=642209290]
+layout_mode = 2
+text = "Shear"
+
+[node name="Slaughter Button" type="Button" parent="Buttons" unique_id=1957153015]
+layout_mode = 2
+text = "Slaughter"
+
+[connection signal="pressed" from="Buttons/Shear Button" to="." method="_on_shear_button_pressed"]
