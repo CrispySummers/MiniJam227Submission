@@ -72,7 +72,7 @@ CLOCK: [2026-12-30 Wed 10:01]--[2026-12-30 Wed 10:04] =>  0:03
 - State "DONE"       from "TODO"       [2026-12-30 Wed 10:08]
 :END:
 
-** TODO components [2/4]
+** TODO components [3/4]
 *** DONE research [2/2]
 **** DONE research how to lead a game jam team :@computer:think:
 :PROPERTIES:
@@ -125,21 +125,27 @@ CLOCK: [2026-12-30 Wed 11:00]--[2026-12-30 Wed 11:03] =>  0:03
 :LOGBOOK:
 - State "KILL"       from "WAIT"       [2027-01-01 Fri 10:19]
 :END:
-*** TODO brainstorm [0/2]
+*** DONE brainstorm [2/2]
 :PROPERTIES:
 :ORDERED:  t
 :END:
-**** TODO come up with 100 ideas based on the theme :@computer:think:
+**** DONE come up with 100 ideas based on the theme :@computer:think:
 :PROPERTIES:
 :EFFORT:   1h
 :END:
 :LOGBOOK:
+- State "DONE"       from "TODO"       [2027-01-01 Fri 10:47]
+CLOCK: [2027-01-01 Fri 10:28]--[2027-01-01 Fri 10:47] =>  0:19
 CLOCK: [2026-12-31 Thu 11:32]--[2026-12-31 Thu 11:43] =>  0:11
 :END:
-**** TODO ask the team to come up with ideas :@computer:think:
+**** DONE ask the team to come up with ideas :@computer:think:
+:LOGBOOK:
+- State "DONE"       from "TODO"       [2027-01-01 Fri 10:47]
+:END:
 *** TODO plan [0/3]
 SCHEDULED: <2027-01-01 Fri>
 **** TODO make a poll based on the best ideas you've seen so far :@computer:think:
+SCHEDULED: <2027-01-01 Fri 11:00>
 :PROPERTIES:
 :EFFORT:   5min
 :END:
