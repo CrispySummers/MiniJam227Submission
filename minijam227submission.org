@@ -72,7 +72,7 @@ CLOCK: [2026-12-30 Wed 10:01]--[2026-12-30 Wed 10:04] =>  0:03
 - State "DONE"       from "TODO"       [2026-12-30 Wed 10:08]
 :END:
 
-** TODO components [3/4]
+** TODO components [4/7]
 *** DONE research [2/2]
 **** DONE research how to lead a game jam team :@computer:think:
 :PROPERTIES:
@@ -142,19 +142,370 @@ CLOCK: [2026-12-31 Thu 11:32]--[2026-12-31 Thu 11:43] =>  0:11
 :LOGBOOK:
 - State "DONE"       from "TODO"       [2027-01-01 Fri 10:47]
 :END:
-*** TODO plan [0/3]
+*** DONE plan [3/3]
 SCHEDULED: <2027-01-01 Fri>
-**** TODO make a poll based on the best ideas you've seen so far :@computer:think:
+**** DONE make a poll based on the best ideas you've seen so far :@computer:think:
 SCHEDULED: <2027-01-01 Fri 11:00>
 :PROPERTIES:
 :EFFORT:   5min
 :END:
-**** WAIT wait for the poll to finish :@computer:think:
-SCHEDULED: <2026-12-31 Thu 10:00>
-**** TODO create an action plan for what the team (and I) need to do :@computer:think:
+:LOGBOOK:
+- State "DONE"       from "TODO"       [2027-01-01 Fri 11:16]
+:END:
+**** DONE wait for the poll to finish :@computer:think:
+SCHEDULED: <2027-01-01 Fri 14:00>
+:LOGBOOK:
+- State "DONE"       from "WAIT"       [2027-01-01 Fri 14:23]
+:END:
+**** DONE create an action plan for what the team (and I) need to do :@computer:think:
 :PROPERTIES:
 :EFFORT:   10min
 :END:
+:LOGBOOK:
+- State "DONE"       from "TODO"       [2027-01-01 Fri 14:56]
+CLOCK: [2027-01-01 Fri 14:40]--[2027-01-01 Fri 14:56] =>  0:16
+CLOCK: [2027-01-01 Fri 14:29]--[2027-01-01 Fri 14:33] =>  0:04
+CLOCK: [2027-01-01 Fri 14:23]--[2027-01-01 Fri 14:29] =>  0:06
+:END:
+*** TODO must have [0/3]
+**** TODO sheep [0/1]
+***** TODO code the tracking of sheep (and their lifecycles) :@computer:think:
+:PROPERTIES:
+:EFFORT:   20min
+:END:
+**** TODO wool tracking and shearing [0/1]
+***** TODO code the tracking of wool :@computer:think:
+:PROPERTIES:
+:EFFORT:   5min
+:END:
+***** TODO code the shearing of sheep :@computer:think:
+:PROPERTIES:
+:EFFORT:   5min
+:END:
+**** TODO bank [0/1]
+***** TODO code the tracking of the player's bank :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+*** TODO should have [0/8]
+**** TODO sheep movement [0/1]
+***** TODO code the movement of sheep :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+**** TODO breeding [0/2]
+***** TODO natural breeding [0/1]
+****** TODO code the natural breeding of sheep :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+***** TODO selective breeding [0/1]
+****** TODO code a UI for selective breeding :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+**** TODO terrain [0/1]
+***** TODO terrain tiles [0/2]
+:PROPERTIES:
+:ORDERED:  t
+:END:
+****** TODO draw "Terrain Tiles" [0/2]
+:PROPERTIES:
+:ORDERED:  t
+:END:
+******* TODO download references for "Terrain Tiles" :@computer:think:
+:PROPERTIES:
+:EFFORT:   2min
+:END:
+******* TODO label the components of "Terrain Tiles" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+******* TODO label the shapes, locations, colors, and textures of "Terrain Tiles" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+******* TODO label the secondary and teritary details of "Terrain Tiles" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+******* TODO sketch out the basic appearance of "Terrain Tiles" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+******* TODO refine the sketch of "Terrain Tiles" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+******* TODO color in the sketch of "Terrain Tiles" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+******* TODO texture the sketch of "Terrain Tiles" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+- checklist of things to add (in seperate layers)
+    - [ ] shadows
+    - [ ] lighting
+    - [ ] grime
+    - [ ] reflections
+******* TODO review the sketch of "Terrain Tiles" for what I could do better and take note :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+****** TODO import terrain tiles into the project :@computer:think:
+:PROPERTIES:
+:EFFORT:   20min
+:END:
+**** TODO building [0/2]
+***** TODO building [0/1]
+****** TODO code the buying and placing of buildings :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+***** TODO building tiles [0/2]
+:PROPERTIES:
+:ORDERED:  t
+:END:
+****** TODO draw "Building Tiles" [0/2]
+:PROPERTIES:
+:ORDERED:  t
+:END:
+******* TODO download references for "Building Tiles" :@computer:think:
+:PROPERTIES:
+:EFFORT:   2min
+:END:
+******* TODO label the components of "Building Tiles" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+******* TODO label the shapes, locations, colors, and textures of "Building Tiles" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+******* TODO label the secondary and teritary details of "Building Tiles" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+******* TODO sketch out the basic appearance of "Building Tiles" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+******* TODO refine the sketch of "Building Tiles" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+******* TODO color in the sketch of "Building Tiles" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+******* TODO texture the sketch of "Building Tiles" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+- checklist of things to add (in seperate layers)
+    - [ ] shadows
+    - [ ] lighting
+    - [ ] grime
+    - [ ] reflections
+******* TODO review the sketch of "Building Tiles" for what I could do better and take note :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+****** TODO import building tiles into the project :@computer:think:
+:PROPERTIES:
+:EFFORT:   20min
+:END:
+**** TODO music [0/2]
+***** TODO gameplay theme [/]
+****** WAIT wait for the musicians to make the gameplay theme
+***** TODO main menu theme [/]
+****** WAIT wait for the musicians to make the main menu theme
+**** TODO player character [0/2]
+:PROPERTIES:
+:ORDERED:  t
+:END:
+***** TODO code the player character movement :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+***** TODO import the player character sprite :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+**** TODO seasonal changes [0/4]
+***** TODO spring [0/1]
+****** TODO code environmental changes for spring :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+***** TODO summer [0/1]
+****** TODO code environmental changes for summer :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+***** TODO autumn [0/1]
+****** TODO code environmental changes for autumn :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+***** TODO winter [0/1]
+****** TODO code environmental changes for winter :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+**** TODO art [/]
+***** TODO draw "Farmer" [0/2]
+:PROPERTIES:
+:ORDERED:  t
+:END:
+****** TODO download references for "Farmer" :@computer:think:
+:PROPERTIES:
+:EFFORT:   2min
+:END:
+****** TODO label the components of "Farmer" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+****** TODO label the shapes, locations, colors, and textures of "Farmer" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+****** TODO label the secondary and teritary details of "Farmer" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+****** TODO sketch out the basic appearance of "Farmer" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+****** TODO refine the sketch of "Farmer" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+****** TODO color in the sketch of "Farmer" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+****** TODO texture the sketch of "Farmer" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+- checklist of things to add (in seperate layers)
+    - [ ] shadows
+    - [ ] lighting
+    - [ ] grime
+    - [ ] reflections
+****** TODO review the sketch of "Farmer" for what I could do better and take note :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+***** TODO draw "Sheep" [0/2]
+:PROPERTIES:
+:ORDERED:  t
+:END:
+****** TODO download references for "Sheep" :@computer:think:
+:PROPERTIES:
+:EFFORT:   2min
+:END:
+****** TODO label the components of "Sheep" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+****** TODO label the shapes, locations, colors, and textures of "Sheep" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+****** TODO label the secondary and teritary details of "Sheep" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+****** TODO sketch out the basic appearance of "Sheep" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+****** TODO refine the sketch of "Sheep" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+****** TODO color in the sketch of "Sheep" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+****** TODO texture the sketch of "Sheep" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+- checklist of things to add (in seperate layers)
+    - [ ] shadows
+    - [ ] lighting
+    - [ ] grime
+    - [ ] reflections
+****** TODO review the sketch of "Sheep" for what I could do better and take note :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+*** TODO nice to have [0/2]
+**** TODO seasonal music [0/1]
+***** TODO spring music [0/1]
+****** TODO wait for the musicians to make spring music
+***** TODO summer music [0/1]
+****** TODO wait for the musicians to make winter music
+***** TODO autumn music [0/1]
+****** TODO wait for the musicians to make autumn music
+***** TODO winter music [0/1]
+****** TODO wait for the musicians to make winter music
+**** TODO different sheep textures [0/2]
+:PROPERTIES:
+:ORDERED:  t
+:END:
+***** TODO draw "Different Sheep Textures" [0/2]
+:PROPERTIES:
+:ORDERED:  t
+:END:
+****** TODO download references for "Different Sheep Textures" :@computer:think:
+:PROPERTIES:
+:EFFORT:   2min
+:END:
+****** TODO label the components of "Different Sheep Textures" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+****** TODO label the shapes, locations, colors, and textures of "Different Sheep Textures" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+****** TODO label the secondary and teritary details of "Different Sheep Textures" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+****** TODO sketch out the basic appearance of "Different Sheep Textures" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+****** TODO refine the sketch of "Different Sheep Textures" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+****** TODO color in the sketch of "Different Sheep Textures" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+****** TODO texture the sketch of "Different Sheep Textures" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+- checklist of things to add (in seperate layers)
+    - [ ] shadows
+    - [ ] lighting
+    - [ ] grime
+    - [ ] reflections
+****** TODO review the sketch of "Different Sheep Textures" for what I could do better and take note :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+***** TODO import the different sheep textures :@computer:think:
 ** TODO finish "Mini Jam 227 Submission" [0/1]
 :PROPERTIES:
 :ORDERED:  t
