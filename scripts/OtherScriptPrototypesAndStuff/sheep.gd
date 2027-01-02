@@ -60,6 +60,3 @@ func AttackWolf() -> void:
 	pass
 	#if WolfCollision1.has_overlapping_areas:
 		#Wolf.health -=round(randf(),2) * Fear
-
-
-	pass # Replace with function body.
