@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://vcjrvyyf55kg"]
+
+[ext_resource type="Script" uid="uid://bqlbopgj4cqqj" path="res://scripts/ui/inventory.gd" id="1_s6ek7"]
+
+[node name="Inventory" type="VBoxContainer" unique_id=692421513]
+offset_right = 1147.0
+offset_bottom = 639.0
+script = ExtResource("1_s6ek7")
+metadata/_tab_index = 0
+
+[node name="Item List" type="ItemList" parent="." unique_id=469704837]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Buttons" type="HBoxContainer" parent="." unique_id=942472582]
+layout_mode = 2
+
+[node name="Sell Button" type="Button" parent="Buttons" unique_id=1210594647]
+layout_mode = 2
+text = "Sell Item"
+
+[connection signal="pressed" from="Buttons/Sell Button" to="." method="_on_sell_button_pressed"]

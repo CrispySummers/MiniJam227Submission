@@ -167,7 +167,7 @@ CLOCK: [2027-01-01 Fri 14:40]--[2027-01-01 Fri 14:56] =>  0:16
 CLOCK: [2027-01-01 Fri 14:29]--[2027-01-01 Fri 14:33] =>  0:04
 CLOCK: [2027-01-01 Fri 14:23]--[2027-01-01 Fri 14:29] =>  0:06
 :END:
-*** TODO must have [3/6]
+*** TODO must have [2/6]
 **** DONE sheep [1/1]
 ***** DONE code the tracking of sheep (and their lifecycles) :@computer:think:
 :PROPERTIES:
@@ -196,13 +196,20 @@ CLOCK: [2027-01-01 Fri 17:06]--[2027-01-01 Fri 17:07] =>  0:01
 - State "DONE"       from "TODO"       [2027-01-01 Fri 17:23]
 CLOCK: [2027-01-01 Fri 17:07]--[2027-01-01 Fri 17:23] =>  0:16
 :END:
-**** DONE bank [1/1]
+**** TODO bank [1/2]
 ***** DONE code the tracking of the player's bank :@computer:think:
 :PROPERTIES:
 :EFFORT:   10min
 :END:
 :LOGBOOK:
 - State "DONE"       from "TODO"       [2027-01-02 Sat 14:35]
+:END:
+***** TODO code the selling of materials :@computer:think:
+:PROPERTIES:
+:EFFORT:   20min
+:END:
+:LOGBOOK:
+CLOCK: [2027-01-02 Sat 19:10]--[2027-01-02 Sat 19:25] =>  0:15
 :END:
 **** TODO breeding [0/2]
 ***** TODO natural breeding [0/1]

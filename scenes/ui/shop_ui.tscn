@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bele6mc1ujspn"]
+
+[ext_resource type="Script" uid="uid://80b28b514p5b" path="res://scripts/ui/shop_ui.gd" id="1_ygcrn"]
+
+[node name="Shop UI" type="VBoxContainer" unique_id=356352873]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ygcrn")
+
+[node name="Available Items" type="ItemList" parent="." unique_id=1997410495]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Buttons" type="HBoxContainer" parent="." unique_id=1065724274]
+layout_mode = 2
+
+[node name="Buy Button" type="Button" parent="Buttons" unique_id=1035550771]
+layout_mode = 2
+text = "Buy"
