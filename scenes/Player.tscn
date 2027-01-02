@@ -7,6 +7,9 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_v6fml"]
 size = Vector2(116, 114)
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_3li8b"]
+radius = 120.0
+
 [node name="Player" type="CharacterBody2D" unique_id=2046578286]
 script = ExtResource("1_v6fml")
 
@@ -23,3 +26,8 @@ process_priority = 300
 process_physics_priority = 300
 script = ExtResource("3_3li8b")
 metadata/_custom_type_script = "uid://bd046eokvcnu2"
+
+[node name="ShearRange" type="Area2D" parent="." unique_id=1782807324]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ShearRange" unique_id=1489973189]
+shape = SubResource("CircleShape2D_3li8b")

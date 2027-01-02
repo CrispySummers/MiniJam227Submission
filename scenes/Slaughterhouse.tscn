@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://djbtnt3ll1sw2"]
+
+[ext_resource type="Script" uid="uid://qtpx6cjow0jq" path="res://scripts/classes/Slaughterhouse.gd" id="1_bqqn2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_42iq5"]
+size = Vector2(258, 308)
+
+[node name="Slaughterhouse" type="Node2D" unique_id=1165400214]
+script = ExtResource("1_bqqn2")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=984414644]
+offset_right = 223.0
+offset_bottom = 283.0
+
+[node name="Label" type="Label" parent="." unique_id=1843765743]
+modulate = Color(0, 0, 0, 1)
+offset_left = 8.0
+offset_top = 19.0
+offset_right = 65.0
+offset_bottom = 38.0
+theme_override_font_sizes/font_size = 44
+text = "Slaughter"
+
+[node name="Entrance" type="Area2D" parent="." unique_id=1785125008]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Entrance" unique_id=2062517948]
+position = Vector2(114, 145)
+shape = SubResource("RectangleShape2D_42iq5")

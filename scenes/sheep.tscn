@@ -9,18 +9,20 @@ script = ExtResource("2_6qn06")
 metadata/_custom_type_script = "uid://q005h0wvoc0t"
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gw4f6"]
-size = Vector2(249, 164)
+size = Vector2(87, 68)
 
 [node name="Sheep" type="RigidBody2D" unique_id=830268809 node_paths=PackedStringArray("breeding_timer")]
+lock_rotation = true
 script = ExtResource("1_t8l8v")
 gene = SubResource("Resource_3li8b")
 breeding_timer = NodePath("Breeding Timer")
-sheep_scene = null
 
 [node name="Sprite" type="Sprite2D" parent="." unique_id=1814076408]
+scale = Vector2(0.42, 0.42)
 texture = ExtResource("2_gw4f6")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1839920126]
+position = Vector2(-5.5, 1)
 shape = SubResource("RectangleShape2D_gw4f6")
 
 [node name="Breeding Timer" type="Timer" parent="." unique_id=84337741]
