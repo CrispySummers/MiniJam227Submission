@@ -26,7 +26,7 @@ var noise_texture: FastNoiseLite = FastNoiseLite.new()
 signal died()
 
 func _physics_process(delta: float) -> void:
-	if PlayerCollision1.has_overlapping_areas:
+	if PlayerCollision1.has_overlapping_areas():
 		var random_force = Vector2(noise_texture.get_noise_2d(Time.get_ticks_msec(), 0), noise_texture.get_noise_2d(0, Time.get_ticks_msec())) * 400000
 		self.apply_central_force(random_force * max(Fear*0.07, 1))
 	else:
@@ -41,7 +41,7 @@ func _physics_process(delta: float) -> void:
 	
 	if health <= 0:
 		kill()
-	if randf() * Fear <= 8:
+	if randf() * Fear >= 8:
 		Attack()
 	satiation = clampf(satiation, 0, max_satiation)
 	satiation -= 1.0 * delta
@@ -54,9 +54,9 @@ func kill() -> void:
 	died.emit()
 	queue_free()
 func Attack() -> void:
-	if PlayerCollision1.has_overlapping_areas:
+	if PlayerCollision1.has_overlapping_areas():
 		Player.health -=100 * Fear
 func AttackWolf() -> void:
 	pass
-	#if WolfCollision1.has_overlapping_areas:
+	#if WolfCollision1.has_overlapping_areas():
 		#Wolf.health -=round(randf(),2) * Fear
