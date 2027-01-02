@@ -167,7 +167,7 @@ CLOCK: [2027-01-01 Fri 14:40]--[2027-01-01 Fri 14:56] =>  0:16
 CLOCK: [2027-01-01 Fri 14:29]--[2027-01-01 Fri 14:33] =>  0:04
 CLOCK: [2027-01-01 Fri 14:23]--[2027-01-01 Fri 14:29] =>  0:06
 :END:
-*** TODO must have [2/3]
+*** TODO must have [3/6]
 **** DONE sheep [1/1]
 ***** DONE code the tracking of sheep (and their lifecycles) :@computer:think:
 :PROPERTIES:
@@ -196,16 +196,13 @@ CLOCK: [2027-01-01 Fri 17:06]--[2027-01-01 Fri 17:07] =>  0:01
 - State "DONE"       from "TODO"       [2027-01-01 Fri 17:23]
 CLOCK: [2027-01-01 Fri 17:07]--[2027-01-01 Fri 17:23] =>  0:16
 :END:
-**** TODO bank [0/1]
-***** TODO code the tracking of the player's bank :@computer:think:
+**** DONE bank [1/1]
+***** DONE code the tracking of the player's bank :@computer:think:
 :PROPERTIES:
 :EFFORT:   10min
 :END:
-*** TODO should have [0/8]
-**** TODO sheep movement [0/1]
-***** TODO code the movement of sheep :@computer:think:
-:PROPERTIES:
-:EFFORT:   10min
+:LOGBOOK:
+- State "DONE"       from "TODO"       [2027-01-02 Sat 14:35]
 :END:
 **** TODO breeding [0/2]
 ***** TODO natural breeding [0/1]
@@ -213,64 +210,13 @@ CLOCK: [2027-01-01 Fri 17:07]--[2027-01-01 Fri 17:23] =>  0:16
 :PROPERTIES:
 :EFFORT:   10min
 :END:
+:LOGBOOK:
+CLOCK: [2027-01-02 Sat 14:39]--[2027-01-02 Sat 14:55] =>  0:16
+:END:
 ***** TODO selective breeding [0/1]
 ****** TODO code a UI for selective breeding :@computer:think:
 :PROPERTIES:
 :EFFORT:   10min
-:END:
-**** TODO terrain [0/1]
-***** TODO terrain tiles [0/2]
-:PROPERTIES:
-:ORDERED:  t
-:END:
-****** TODO draw "Terrain Tiles" [0/2]
-:PROPERTIES:
-:ORDERED:  t
-:END:
-******* TODO download references for "Terrain Tiles" :@computer:think:
-:PROPERTIES:
-:EFFORT:   2min
-:END:
-******* TODO label the components of "Terrain Tiles" :@computer:think:
-:PROPERTIES:
-:EFFORT:   10min
-:END:
-******* TODO label the shapes, locations, colors, and textures of "Terrain Tiles" :@computer:think:
-:PROPERTIES:
-:EFFORT:   10min
-:END:
-******* TODO label the secondary and teritary details of "Terrain Tiles" :@computer:think:
-:PROPERTIES:
-:EFFORT:   10min
-:END:
-******* TODO sketch out the basic appearance of "Terrain Tiles" :@computer:think:
-:PROPERTIES:
-:EFFORT:   10min
-:END:
-******* TODO refine the sketch of "Terrain Tiles" :@computer:think:
-:PROPERTIES:
-:EFFORT:   10min
-:END:
-******* TODO color in the sketch of "Terrain Tiles" :@computer:think:
-:PROPERTIES:
-:EFFORT:   10min
-:END:
-******* TODO texture the sketch of "Terrain Tiles" :@computer:think:
-:PROPERTIES:
-:EFFORT:   10min
-:END:
-- checklist of things to add (in seperate layers)
-    - [ ] shadows
-    - [ ] lighting
-    - [ ] grime
-    - [ ] reflections
-******* TODO review the sketch of "Terrain Tiles" for what I could do better and take note :@computer:think:
-:PROPERTIES:
-:EFFORT:   10min
-:END:
-****** TODO import terrain tiles into the project :@computer:think:
-:PROPERTIES:
-:EFFORT:   20min
 :END:
 **** TODO building [0/2]
 ***** TODO building [0/1]
@@ -328,6 +274,66 @@ CLOCK: [2027-01-01 Fri 17:07]--[2027-01-01 Fri 17:23] =>  0:16
 :EFFORT:   10min
 :END:
 ****** TODO import building tiles into the project :@computer:think:
+:PROPERTIES:
+:EFFORT:   20min
+:END:
+**** TODO sheep movement [0/1]
+***** TODO code the movement of sheep :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+*** TODO should have [0/8]
+**** TODO terrain [0/1]
+***** TODO terrain tiles [0/2]
+:PROPERTIES:
+:ORDERED:  t
+:END:
+****** TODO draw "Terrain Tiles" [0/2]
+:PROPERTIES:
+:ORDERED:  t
+:END:
+******* TODO download references for "Terrain Tiles" :@computer:think:
+:PROPERTIES:
+:EFFORT:   2min
+:END:
+******* TODO label the components of "Terrain Tiles" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+******* TODO label the shapes, locations, colors, and textures of "Terrain Tiles" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+******* TODO label the secondary and teritary details of "Terrain Tiles" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+******* TODO sketch out the basic appearance of "Terrain Tiles" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+******* TODO refine the sketch of "Terrain Tiles" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+******* TODO color in the sketch of "Terrain Tiles" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+******* TODO texture the sketch of "Terrain Tiles" :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+- checklist of things to add (in seperate layers)
+    - [ ] shadows
+    - [ ] lighting
+    - [ ] grime
+    - [ ] reflections
+******* TODO review the sketch of "Terrain Tiles" for what I could do better and take note :@computer:think:
+:PROPERTIES:
+:EFFORT:   10min
+:END:
+****** TODO import terrain tiles into the project :@computer:think:
 :PROPERTIES:
 :EFFORT:   20min
 :END:

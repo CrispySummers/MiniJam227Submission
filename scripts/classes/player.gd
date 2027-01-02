@@ -6,7 +6,6 @@ class_name player
 @export var friction: float = 2200
 
 func _physics_process(delta: float) -> void:
-	
 	var inputDirection: Vector2 = Input.get_vector(
 		"move_left",
 		"move_right",
